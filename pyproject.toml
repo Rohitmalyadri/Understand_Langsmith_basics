@@ -1,0 +1,25 @@
+[project]
+name = "langsmith-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "2300031803@kluniversity.in" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.11",
+    "langsmith>=0.18.2",
+    "mcp<2",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langsmith-tutorial = "langsmith_tutorial:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
